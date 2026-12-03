@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smb"
+version = "1.0.0"
+description = "Hybrid automated coding of simultaneous multimodal behaviors in 3- and 6-month-old infants"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["smb", "smb.gaze", "smb.face", "smb.hand"]
