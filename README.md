@@ -1,6 +1,6 @@
 # Towards Automatic Coding of Pre-Linguistic Multi-Modal Behaviors in Infants
 
-Code for the paper by Levin-Asher\*, Lipsker\*, Sahar and Kishon-Rabin (\* equal contribution).
+Code for the paper by Levin-Asher\*, Lipsker\*, Shahar and Kishon-Rabin (\* equal contribution).
 
 A hybrid framework that codes infants' gaze, facial expression and hand movement automatically from
 video and combines them with manually coded vocal behavior, to describe simultaneous multimodal
