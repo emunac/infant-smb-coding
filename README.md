@@ -244,7 +244,7 @@ request, subject to ethical and institutional approval.
 
 ## Citation
 
-> Levin-Asher, B., Lipsker, E., Sahar, S., & Kishon-Rabin, L. (in preparation). Towards automatic
+> Levin-Asher, B., Lipsker, E., Shahar, S., & Kishon-Rabin, L. (in preparation). Towards automatic
 > coding of pre-linguistic multi-modal behaviors in infants.
 
 ## License
