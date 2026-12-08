@@ -17,6 +17,9 @@ results/
 *.npy
 *.pkl
 
+# published paper material (no participant data)
+!paper/*.pdf
+
 # model weights (downloaded, see models/README.md)
 models/*
 !models/README.md
