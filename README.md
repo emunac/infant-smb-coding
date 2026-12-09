@@ -252,7 +252,7 @@ request, subject to ethical and institutional approval.
 
 ## License
 
-The code is released under the MIT License (see [LICENSE](LICENSE)).
+The original code is licensed under the terms specified in the LICENSE file (see [LICENSE](LICENSE)).
 
 Parts of `smb/gaze/geometry.py` are adapted from
 [pytorch_mpiigaze_demo (ptgaze)](https://github.com/hysts/pytorch_mpiigaze_demo) (MIT License); see
