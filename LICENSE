@@ -1,14 +1,22 @@
 Copyright (c) 2026 Levin-Asher, Lipsker, Shahar, Kishon-Rabin
 
-Permission is hereby granted, free of charge, to use, copy, modify, and redistribute the original software developed for this project for non-commercial academic, educational, and research purposes, provided that:
+Permission is hereby granted, free of charge, to use, copy,
+modify, and redistribute the original software developed for
+this project for non-commercial academic, educational, and
+research purposes, provided that:
 
-1. The original authors and the associated scientific publication are appropriately cited.
-2. This copyright notice and these license terms are included in all copies or substantial portions of the software.
+1. The original authors and the associated scientific
+   publication are appropriately cited.
+2. This copyright notice and these license terms are included
+   in all copies or substantial portions of the software.
 3. Any modifications are clearly identified as such.
 
-Commercial use of the original software developed for this project requires prior written permission from the copyright holders.
+Commercial use of the original software developed for this
+project requires prior written permission from the copyright
+holders.
 
-Third-party components remain subject to their original licenses, as documented in THIRD_PARTY_NOTICES.md.
+Third-party components remain subject to their original
+licenses, as documented in THIRD_PARTY_NOTICES.md.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
 EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
